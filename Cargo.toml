@@ -1,7 +1,7 @@
 [package]
 name = "tree-sitter-typescript"
 description = "TypeScript and TSX grammars for tree-sitter"
-version = "0.21.1"
+version = "0.21.1+rift.3"
 authors = [
   "Max Brunsfeld <maxbrunsfeld@gmail.com>",
   "Amaan Qureshi <amaanq12@gmail.com>",
@@ -15,6 +15,9 @@ autoexamples = false
 
 build = "bindings/rust/build.rs"
 include = [
+  "LICENSE",
+  "LICENSE.tree-sitter-javascript",
+  "ORIGIN.md",
   "common",
   "bindings/rust",
   "typescript/grammar.js",
@@ -28,7 +31,9 @@ include = [
 path = "bindings/rust/lib.rs"
 
 [dependencies]
-tree-sitter = ">=0.21.0"
+tree-sitter = "=0.27.0"
 
 [build-dependencies]
 cc = "1.0.96"
+
+[workspace]
